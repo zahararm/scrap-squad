@@ -13,5 +13,5 @@ My digital sticker book! Open the book, add your own pictures as pages, then cre
 
 ## How to run it
 
-Just open [Scrap Squad](https://zahararm.github.io/scrap-squad/) 
+Just open [Scrap Squad](https://zahararm.github.io/scrap-squad/) and have fun!!
 
