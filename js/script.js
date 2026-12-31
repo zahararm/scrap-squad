@@ -1454,6 +1454,23 @@ $("opts").onclick = (e) => {
   }
   maker();
 };
+$("opts").addEventListener("click", (e) => {
+  const { k, v } = e.target.dataset;
+  if (k) {
+    const b = $("opts").querySelector(`[data-k="${k}"][data-v="${v}"]`);
+    if (b) b.focus({ preventScroll: true });
+  }
+});
+$("create").addEventListener("click", () => {
+  $("maker").scrollTop = 0;
+  $("rand").focus({ preventScroll: true });
+});
+addEventListener("keydown", (e) => {
+  if (e.key == "Escape" && !$("maker").hidden) {
+    $("maker").hidden = true;
+    $("create").focus();
+  }
+});
 $("cancel").onclick = () => ($("maker").hidden = true);
 $("stick").onclick = () => {
   pages[n].push({ look: { ...cur }, x: 50, y: 62, w: 30 });
