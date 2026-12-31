@@ -345,7 +345,7 @@ function hair(st, c) {
       both("M300 100C220 90 180 150 188 240C215 190 260 175 300 120Z", c) +
       shine;
   }
-  if (st == "Cloud fro") {
+  if (st == "Curly fro") {
     b = cloud(
       [
         [300, 130, 95],
