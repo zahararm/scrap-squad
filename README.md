@@ -15,6 +15,3 @@ My digital sticker book! Open the book, add your own pictures as pages, then cre
 
 Just open `index.html` in your browser, or visit the live site on GitHub Pages. No install needed!
 
-## Built with
-
-Plain HTML, CSS, and JavaScript. The characters and book are drawn with SVG, and your pages and lineup are saved with localStorage.
