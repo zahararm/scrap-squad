@@ -37,7 +37,7 @@ const GH = [
     "Curls",
     "Swirl pixie",
     "Spike puffs",
-    "Cloud fro",
+    "Curly fro",
     "Straight",
     "Ponytail",
     "Pigtails",
