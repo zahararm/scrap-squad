@@ -119,7 +119,10 @@ function cleanLook(s) {
     glassesColor: cleanColor(s.glassesColor, "#17151a"),
     xc: {},
   };
-  out.hair = pick(out.body === "Boy" ? BH : GH, s.hair);
+  out.hair = pick(
+    out.body === "Boy" ? BH : GH,
+    s.hair === "Cloud fro" ? "Curly fro" : s.hair,
+  );
   if (s.xc && typeof s.xc === "object")
     for (const k of O.extras)
       if (s.xc[k]) out.xc[k] = cleanColor(s.xc[k], XD[k]);
