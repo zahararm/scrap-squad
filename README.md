@@ -13,5 +13,5 @@ My digital sticker book! Open the book, add your own pictures as pages, then cre
 
 ## How to run it
 
-Just open `index.html` in your browser, or visit the live site on GitHub Pages. No install needed!
+Just open [Chillodoro](https://zahararm.github.io/scrap-squad/) 
 
