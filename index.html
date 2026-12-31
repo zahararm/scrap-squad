@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Scrap Squad</title>
+    <meta
+      name="claude:search"
+      content="A digital sticker book. Open the book, add your own pictures as pages, create cartoon character stickers with braids, locs, curls and other hairstyles, outfits and accessories, then drag them onto the page."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Caveat+Brush&family=Abril+Fatface&family=Anton&family=Alfa+Slab+One&family=Special+Elite&family=Playfair+Display:wght@900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <filter id="ink" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency=".035"
+          numOctaves="2"
+          seed="7"
+        />
+        <feDisplacementMap
+          in="SourceGraphic"
+          scale="7"
+          xChannelSelector="R"
+          yChannelSelector="G"
+        />
+      </filter>
+    </svg>
+    <main>
+      <button id="cover" aria-label="Open Scrap Squad">
+        <svg viewBox="0 0 300 400"></svg>
+      </button>
+      <div id="book" hidden>
+        <div class="bar"><button id="close">✕ Close book</button></div>
+        <div class="bar">
+          <button id="prev" aria-label="Previous page">◀</button
+          ><span id="title"></span
+          ><button id="next" aria-label="Next page">▶</button
+          ><button id="create">＋ Create a sticker</button>
+        </div>
+        <div id="page"></div>
+        <div class="bar" id="tools" hidden>
+          <button data-t="big">Bigger</button
+          ><button data-t="small">Smaller</button
+          ><button data-t="del">Peel off</button>
+        </div>
+        <p>
+          <label style="text-decoration: underline; cursor: pointer"
+            >Use my own picture for this page<input
+              id="bg"
+              type="file"
+              accept="image/*"
+              hidden
+          /></label>
+        </p>
+        <p>
+          <button id="addpage">＋ New page</button>
+          <button id="delpage" hidden>Delete this page</button>
+        </p>
+        <p><button id="nobg" hidden>Remove my picture</button></p>
+        <p id="note" role="status"></p>
+        <p>Drag stickers to move them. Tap one to resize or remove it.</p>
+      </div>
+      <div id="maker" hidden role="dialog" aria-label="Create a sticker">
+        <div class="wrap">
+          <h1>Fit Lineup</h1>
+          <div class="studio">
+            <div id="preview"></div>
+            <div id="opts"></div>
+          </div>
+          <p>
+            <button id="rand">Shuffle outfit</button>
+            <button id="add">Add to lineup</button>
+            <button id="stick">Put it in the book</button>
+            <button id="cancel">Back</button>
+          </p>
+          <div id="line" aria-label="Your lineup. Tap one to edit it."></div>
+        </div>
+      </div>
+    </main>
+    <script src="js/script.js"></script>
+  </body>
+</html>
